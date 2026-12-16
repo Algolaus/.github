@@ -27,5 +27,5 @@
 ### Core Stack & Co-Founders
 
 - **Stack:** `Flutter` · `Dart` · `React` · `TypeScript` · `Tailwind CSS` · `Firebase Auth` · `Cloud Firestore` · `Cloud Functions` · `Gemini AI`
-- **Co-Founders:** [Mark-Alex Hideg (`@hidmar`)](https://github.com/hidmar) & [`@cerik05`](https://github.com/cerik05)
+- **Co-Founders:** (`@hidmar`)](https://github.com/hidmar) & [`@cerik05`](https://github.com/cerik05)
 - **Live Showcase:** **[https://algolaus.github.io/](https://algolaus.github.io/)**
